@@ -220,6 +220,12 @@ public class ListUtils {
         }
     }
 
+    public static <T> void expandWithValues(List<T> list, T value, int finalSize) {
+        for (int i = 0; i < finalSize - list.size(); i++) {
+            list.add(value);
+        }
+    }
+
     public static <T> String printList(List<T> list) {
         List<String> stringifiedList = list.stream().map(Object::toString).toList();
         return "[" + String.join(", ", stringifiedList) + "]";

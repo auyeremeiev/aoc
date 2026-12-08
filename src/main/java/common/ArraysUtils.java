@@ -2,6 +2,27 @@ package common;
 
 public class ArraysUtils {
 
+    public static void swap(Character[] array, Character char1, Character char2) {
+        int from = charAt(array, char1);
+        int to = charAt(array, char2);
+        swap(array, from, to);
+    }
+
+    public static int charAt(Character[] array, Character it) {
+        for (int i = 0; i < array.length; i++) {
+            if (array[i] == it) {
+                return i;
+            }
+        }
+        return -1;
+    }
+
+    public static void swap(Character[] array, int from, int to) {
+        Character temp = array[from];
+        array[from] = array[to];
+        array[to] = temp;
+    }
+
     public static void removeAndShift(int[] array, int index) {
         removeAndShift(array, index, 1);
     }

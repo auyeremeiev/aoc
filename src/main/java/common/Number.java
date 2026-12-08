@@ -31,6 +31,11 @@ public class Number {
         return new BigDecimal(number);
     }
 
+    public static boolean isNatural(double d) {
+        double eps = 1e-7;
+        return Math.abs(d - Math.round(d)) < eps;
+    }
+
     public static long pow10(long n) {
         if (n == 0) return 1;
         return (long) Math.pow(10, n);
