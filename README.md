@@ -2,11 +2,12 @@
 
 I didn't measure all the tasks I did. Here is the table of those I measured:
 
-| Day                                    | Task1  |   Task2 |
-|----------------------------------------|:------:|--------:|
-| [1](src/main/java/aoc2026/Day1.java)   | 0.17ms |  0.06ms |
-| [2](src/main/java/aoc2026/Day2.java)   | 0.09ms |   0.03ms |
-| [2](src/main/java/aoc2026/Day3.java)   | 0.18ms |   0.40ms |
+| Day                                  | Task1  |  Task2 |
+|--------------------------------------|:------:|-------:|
+| [1](src/main/java/aoc2026/Day1.java) | 0.17ms | 0.06ms |
+| [2](src/main/java/aoc2026/Day2.java) | 0.09ms | 0.03ms |
+| [3](src/main/java/aoc2026/Day3.java) | 0.18ms | 0.40ms |
+| [4](src/main/java/aoc2026/Day4.java) | 0.89ms  |  2.8ms |
 
 # Advent of code 2025
 

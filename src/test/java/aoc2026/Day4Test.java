@@ -10,169 +10,73 @@ public class Day4Test {
 
     @Test
     public void testPart1Short() {
-        long result = Day4.part1("""
-                #...#
-                .....
-                .....
-                .....
-                #...#
-        """);
-        assertThat(result).isEqualTo(1);
+        long result = Day4.part1("rgbrgbrgbr");
+        assertThat(result).isEqualTo(3);
     }
 
     @Test
     public void testPart1Short2() {
-        long result = Day4.part1("""
-                #.###
-                .##.#
-                ##.##
-                .#.#.
-                .##.#
-                """);
-        assertThat(result).isEqualTo(1);
+        long result = Day4.part1("?rv");
+        assertThat(result).isEqualTo(2);
     }
 
     @Test
     public void testPart1Short3() {
-        long result = Day4.part1("""
-                #..#
-                .##.
-                .##.
-                #..#
-                """);
-        assertThat(result).isEqualTo(2);
+        long result = Day4.part1("o??v???y");
+        assertThat(result).isEqualTo(5);
     }
 
     @Test
     public void testPart1Short4() {
-        long result = Day4.part1("""
-                #...#
-                .....
-                ..#.#
-                .....
-                #.#.#
-                """);
-        assertThat(result).isEqualTo(2);
+        long result = Day4.part1("??bg?v??");
+        assertThat(result).isEqualTo(4);
     }
 
     @Test
     public void testPart1Short5() {
-        long result = Day4.part1("""
-                #.#.#
-                .....
-                #.#.#
-                .....
-                #.#.#
-                """);
-        assertThat(result).isEqualTo(5);
+        long result = Day4.part1("??b?????");
+        assertThat(result).isEqualTo(1);
     }
 
     @Test
     public void testPart1Short6() {
         long result = Day4.part1("""
-                #####
-                #####
-                #####
-                #####
-                #####
+                rgbrgbrgbr
+                ?rv
+                o??v???y
+                ??bg?v??
+                ??b?????
+                ???
                 """);
-        assertThat(result).isEqualTo(30);
+        assertThat(result).isEqualTo(16);
     }
 
     @Test
     public void testPart1Full() {
-        String input = readFile("inputs/aoc2026/day3-full");
+        String input = readFile("inputs/aoc2026/day4-full");
         long result = Day4.part1(input);
-        assertThat(result).isEqualTo(270L);
-    }
-
-    @Test
-    public void testPart2Short() {
-        long result = Day4.part2("""
-                #...#
-                .....
-                .....
-                .....
-                #...#
-        """);
-        assertThat(result).isEqualTo(1);
-    }
-
-    @Test
-    public void testPart2Short2() {
-        long result = Day4.part2("""
-                .#...
-                ....#
-                .....
-                #....
-                ...#.
-                """);
-        assertThat(result).isEqualTo(1);
-    }
-
-    @Test
-    public void testPart2Short3() {
-        long result = Day4.part2("""
-                #..#
-                .##.
-                .##.
-                #..#
-                """);
-        assertThat(result).isEqualTo(2);
-    }
-
-    @Test
-    public void testPart2Short4() {
-        long result = Day4.part2("""
-                #...#
-                .....
-                ..#.#
-                .....
-                #.#.#
-                """);
-        assertThat(result).isEqualTo(2);
-    }
-
-    @Test
-    public void testPart2Short7() {
-        long result = Day4.part2("""
-                ...#...
-                .......
-                .......
-                #.....#
-                .......
-                .......
-                ...#...
-                """);
-        assertThat(result).isEqualTo(1);
-    }
-
-    @Test
-    public void testPart2Short5() {
-        long result = Day4.part2("""
-                #..#..#
-                .......
-                .......
-                #..#..#
-                .......
-                .......
-                #..#..#
-                """);
-        assertThat(result).isEqualTo(6);
+        assertThat(result).isEqualTo(8073L);
     }
 
     @Test
     public void testPart2Short6() {
         long result = Day4.part2("""
-                #######
-                #######
-                #######
-                #######
-                #######
-                #######
-                #######
+                rro??
+                ?g
+                ?g???
+                ??r?????
+                ??g?
+                ??
+                yy?v?o
+                ???v
+                b?g??
+                ?y??v?or
+                ????r?o
+                ??
+                ?????
+                ?r??v?r
                 """);
-        assertThat(result).isEqualTo(196);
+        assertThat(result).isEqualTo(1861);
     }
 
     @Test
