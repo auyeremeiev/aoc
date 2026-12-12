@@ -210,6 +210,21 @@ public class ListUtils {
         }
     }
 
+    public static <T> void fillSupplier(List<T> list, Supplier<T> supplier, int size) {
+        for (int i = 0; i < size; i++) {
+            list.add(supplier.get());
+        }
+    }
+
+    public static <T> List<List<T>> initMatrix(int dimension, T value) {
+        List<List<T>> matrix = new ArrayList<>(dimension);
+        for (int i = 0; i < dimension; i++) {
+            matrix.add(new ArrayList<>(Collections.nCopies(dimension, value)));
+        }
+
+        return matrix;
+    }
+
     public static <T> void fillMatrix(List<List<T>> matrix, T value, int size) {
         for (int i = 0; i < size; i++) {
             List<T> currentRow = new ArrayList<>();

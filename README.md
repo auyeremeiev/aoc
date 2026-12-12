@@ -8,6 +8,7 @@ I didn't measure all the tasks I did. Here is the table of those I measured:
 | [2](src/main/java/aoc2026/Day2.java) | 0.09ms | 0.03ms |
 | [3](src/main/java/aoc2026/Day3.java) | 0.18ms | 0.40ms |
 | [4](src/main/java/aoc2026/Day4.java) | 0.89ms  |  2.8ms |
+| [6](src/main/java/aoc2026/Day6.java) | 2.16ms  |  3.8ms |
 
 # Advent of code 2025
 
