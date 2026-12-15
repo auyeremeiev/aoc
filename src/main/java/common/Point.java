@@ -13,6 +13,10 @@ public class Point extends Pair<Integer, Integer> {
         return getLeft() < matrix.size() && getRight() < matrix.get(0).size() && getLeft() >= 0 && getRight() >= 0;
     }
 
+    public String stringify() {
+        return getLeft() + "," + getRight();
+    }
+
     public static Point of(Integer left, Integer right) {
         return new Point(left, right);
     }
